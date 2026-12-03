@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-27 00:07+0100\n"
+"PO-Revision-Date: 2026-12-03 23:21+0100\n"
 "Last-Translator: jls17\n"
 "Language-Team: \n"
 "Language: de\n"
@@ -127184,13 +127184,19 @@ msgstr "<color=#ffff00ff><b>Klicken, um diesen DLC im Shop anzusehen</b></color>
 
 #. STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_LABEL
 msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_LABEL"
-msgid ""
-msgstr ""
+msgid "Not Installed"
+msgstr "Nicht Installiert"
 
 #. STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_TOOLTIP
 msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_TOOLTIP"
-msgid "This DLC is owned but not currently installed"
-msgstr "Dieser DLC ist im Besitz, aber derzeit nicht installiert"
+msgid ""
+"This DLC is owned but not currently installed\n"
+"\n"
+"<color=#ffff00ff><b>Click to view this DLC in the store</b></color>"
+msgstr ""
+"Dieser DLC ist im Besitz, aber derzeit nicht installiert\n"
+"\n"
+"<color=#ffff00ff><b>Klicken, um diesen DLC im Shop anzusehen</b></color>"
 
 #. STRINGS.UI.FRONTEND.MAINMENU.DLC.COSMETIC_CONTENT_ACTIVE_TOOLTIP
 msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.COSMETIC_CONTENT_ACTIVE_TOOLTIP"
@@ -154586,3 +154592,7 @@ msgstr ""
 msgctxt "STRINGS.WORLDS.WATERMOONLET.NAME"
 msgid "Water Asteroid"
 msgstr "Wasser-Asteroid"
+
+#~ msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_TOOLTIP"
+#~ msgid "This DLC is owned but not currently installed"
+#~ msgstr "Dieser DLC ist im Besitz, aber derzeit nicht installiert"
